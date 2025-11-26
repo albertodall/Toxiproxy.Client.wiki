@@ -1,5 +1,3 @@
-# Development and Release Strategy
-
 ## Overview
 
 This project uses **Release Flow**, a Git branching strategy optimized for continuous delivery with stable release branches.  
