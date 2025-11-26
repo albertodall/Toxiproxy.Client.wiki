@@ -1,4 +1,4 @@
-### 1. Feature Development
+### Feature Development
 
 **Scenario:** Adding a new feature
 
@@ -46,7 +46,7 @@ git branch -d feature/feature-1
 git push origin --delete feature/feature-1
 ```
 
-### 2. Working on Main
+### Working on Main
 
 Commits on main automatically:
 - Increment version: `1.1.0-preview.{commits-since-tag}`
